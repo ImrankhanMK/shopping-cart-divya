@@ -1,7 +1,22 @@
+.navbar{
+    background-color:#000080 ;
+    position:fixed;
+    width: 100%;
+}
 .navbar-main {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    /* background-color: #000080; */
+    color:#fff;
+    /* padding:20px; */
+    /* position:fixed; */
+    /* top: 0; */
+    /* left: 0; */
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px;
+
  }
 
 .nav-left {
@@ -11,7 +26,7 @@
 }
 
 .nav-left a {
-   
+  color: white !important;
   text-decoration: none;
   color: black;
   font-weight: bold;
@@ -23,22 +38,52 @@
     justify-content: space-between;
     align-items: center;
 }
-
+.nav-right .login-btn {
+    background-color: red;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+   
+}
+.navbar-menu-icon {
+    color: red;
+    font-size: 24px;
+    cursor: pointer;
+    display: none;
+    margin: 10px;
+    /* margin-top: 500px; */
+     /* margin-top: 500px !important; */
+}
 @media screen and (max-width: 768px) {
 
 }
 
 @media screen and (max-width: 467px) {
+    .navbar{
+     left: 88%;
+}
+.navbar-open {
+    position: fixed;
+    left: 0;
+  }
     .navbar-main {
+        display: none;
         flex-direction: column;
         align-items: flex-start;
+        
+        /* width: 100% !important; */
+        /* overflow-y: hidden !important; */
     }
 
     .nav-left  {
  flex-direction: column;
         align-items: flex-start;
 }
-
+.navbar-menu-icon {
+    display: block;
+}
     
     
 }
