@@ -5,7 +5,8 @@ import '../styles/navbar.css';
 const  Navbar = () => {
     return (
         <>
-        <div className='navbar-main'>
+        <div className='navbar-container'>
+            <div className='navbar-main'>
                 <div className='nav-left'>
                     <img src='' alt='logo'/>
                     <a>Men</a>
@@ -18,9 +19,18 @@ const  Navbar = () => {
                 <div className='nav-right'>
                     <img src='' alt='cart'/>
                      <img src='' alt='cart'/>
-                     <button>Login</button>
-                </div>
+                     <button>Login</button>                     
+                </div>               
+                   
             </div>
+
+             <div className='navbar-mobile'>
+                <i className="bi bi-x-circle icon-close"></i> 
+            </div>
+
+    </div>
+            
+
         </>          
        
     )
